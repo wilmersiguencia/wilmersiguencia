@@ -1,190 +1,145 @@
+<div align="center">
 
-<h1 align="center">Wilmer Sigüencia</h1>
+<h1>Wilmer Sigüencia</h1>
 
-<h3 align="center">
-  Python Backend Developer | Automation | DevSecOps
-</h3>
+<h3>Python Backend Developer · Automation · DevSecOps</h3>
 
-<p align="center">
-  Building reliable backend systems and automation solutions
-  that solve real-world business problems.
+<p>
+  I build reliable backend systems and automation tools<br/>
+  that solve real business problems.
 </p>
 
-<p align="center">
-  <a href="https://github.com/wilmersiguencia">GitHub</a>
-  •
-  <a href="https://www.linkedin.com/in/wilmer-siguencia-92022b293/">LinkedIn</a>
+<p>
+  <a href="https://www.linkedin.com/in/wilmer-siguencia-92022b293/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:TODO@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open_to_work-2EA44F?style=for-the-badge" alt="Open to work"/>
 </p>
 
----
+<p>📍 Ecuador · Software Engineering Student</p>
 
-<table>
-<tr>
-<td width="65%" valign="top">
+</div>
 
-## About Me
+<hr/>
 
-I'm a Software Engineering student focused on **backend development, business automation, and secure software engineering**.
+<h2 align="center">About Me</h2>
 
-I enjoy transforming business requirements into reliable software solutions, building APIs, integrating databases, and automating repetitive workflows.
+<p align="center">
+  Software Engineering student focused on <b>backend development, business automation, and secure software delivery</b>.<br/>
+  I turn business requirements into maintainable software: REST APIs, database design, and automated workflows, with security built in from the start.
+</p>
 
-My goal is to develop maintainable applications following software engineering best practices, with a strong focus on performance, reliability, and security.
-
-- Python Backend Development
-- REST API Development
-- Database Design & Integration
-- Business Process Automation
-- CI/CD & DevSecOps Practices
-- Software Architecture
-
-</td>
-<td width="35%" valign="middle" align="center">
-
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="220" alt="Coding animation"/>
-
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center" width="25%">🐍<br/><b>Backend & APIs</b><br/><sub>FastAPI · Flask · REST</sub></td>
+    <td align="center" width="25%">🗄️<br/><b>Databases</b><br/><sub>PostgreSQL · MySQL · Redis</sub></td>
+    <td align="center" width="25%">⚙️<br/><b>Automation</b><br/><sub>Scraping · Billing · Reports</sub></td>
+    <td align="center" width="25%">🔐<br/><b>DevSecOps</b><br/><sub>CI/CD · SAST · Container scanning</sub></td>
+  </tr>
 </table>
 
----
+<hr/>
 
-## Featured Projects
+<h2 align="center">Featured Projects</h2>
 
-### 01. Business Management ERP
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 Business Management ERP</h3>
+      <p>Centralizes inventory, sales, expenses, and product management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white" alt="Redis"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker"/>
+      </p>
+      <ul>
+        <li>Layered architecture with authentication</li>
+        <li>Dockerized for reproducible deployment</li>
+      </ul>
+      <a href="https://github.com/wilmersiguencia/TODO">Repository</a> · <a href="TODO">Demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💧 Water Management & Billing</h3>
+      <p>Manages customers, meter readings, billing, and operational reports.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" alt="Flask"/>
+        <img src="https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white" alt="SQL"/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"/>
+      </p>
+      <ul>
+        <li>Automated billing from meter readings</li>
+        <li>CSV / Excel import and export</li>
+      </ul>
+      <a href="https://github.com/wilmersiguencia/TODO">Repository</a> · <a href="TODO">Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Automation & Lead Generation</h3>
+      <p>Collects business info, analyzes websites, and organizes qualified leads.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white" alt="Playwright"/>
+        <img src="https://img.shields.io/badge/Web_Scraping-555555" alt="Web Scraping"/>
+      </p>
+      <ul>
+        <li>Automated data extraction and cleaning</li>
+        <li>Lead qualification from website analysis</li>
+      </ul>
+      <a href="https://github.com/wilmersiguencia/TODO">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Secure CI/CD Pipeline <sub>(in progress)</sub></h3>
+      <p>Automated security checks that catch vulnerabilities before deployment.</p>
+      <p>
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+        <img src="https://img.shields.io/badge/Semgrep-1B2C3E" alt="Semgrep"/>
+        <img src="https://img.shields.io/badge/Trivy-1904DA" alt="Trivy"/>
+        <img src="https://img.shields.io/badge/Gitleaks-555555" alt="Gitleaks"/>
+      </p>
+      <ul>
+        <li>Secret detection, SAST, and image scanning</li>
+        <li>Build fails on high-severity findings</li>
+      </ul>
+      <a href="https://github.com/wilmersiguencia/TODO">Repository</a>
+    </td>
+  </tr>
+</table>
 
-A business management system designed to centralize business operations, including inventory, sales, expenses, and product management.
+<hr/>
 
-**Technology Stack**
-
-`Python` `FastAPI` `PostgreSQL` `Redis` `SQLAlchemy` `Docker`
-
-**Focus:** Backend architecture, database management, authentication, and business workflows.
-
----
-
-### 02. Water Management & Billing System
-
-A web application designed to manage customer information, water meter readings, billing calculations, and operational reports.
-
-**Technology Stack**
-
-`Python` `Flask` `SQL` `JavaScript` `Excel/CSV`
-
-**Focus:** Business automation, billing workflows, data processing, and reporting.
-
----
-
-### 03. Business Automation & Lead Generation
-
-A Python-based automation project designed to collect business information, analyze websites, and organize potential leads.
-
-**Technology Stack**
-
-`Python` `Playwright` `Web Scraping` `Data Processing`
-
-**Focus:** Workflow automation, information extraction, and lead qualification.
-
----
-
-### 04. Secure CI/CD Pipeline
-
-Currently developing an automated security pipeline to identify vulnerabilities before software deployment.
-
-**Technology Stack**
-
-`GitHub Actions` `Gitleaks` `Semgrep` `Trivy` `Docker`
-
-**Focus:** Shift-Left Security, automated vulnerability scanning, and secure software delivery.
-
----
-
-## Technical Skills
-
-### Languages
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" alt="Python"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" alt="JavaScript"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="42" alt="PHP"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" alt="Java"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42" alt="SQL"/>
-</p>
-
-### Backend & Frameworks
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="42" alt="FastAPI"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="42" alt="Flask"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="42" alt="SQLAlchemy"/>
-</p>
-
-### Databases
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" alt="PostgreSQL"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42" alt="MySQL"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="42" alt="SQLite"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="42" alt="Redis"/>
-</p>
-
-### DevOps & Tools
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" alt="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" alt="GitHub"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="42" alt="GitLab"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="42" alt="Docker"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="42" alt="Linux"/>
-</p>
-
----
-
-## Currently Learning & Improving
-
-- CI/CD automation with GitHub Actions and GitLab CI.
-- Application Security and automated vulnerability scanning.
-- Infrastructure as Code with Terraform.
-- Docker security and container hardening.
-- Cloud infrastructure and deployment practices.
-
----
-
-
-<h2 align="center">📊 Actividad de GitHub</h2>
-
-<div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=wilmersiguencia&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"
-    height="165"
-    alt="Estadísticas de GitHub"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=wilmersiguencia&layout=compact&theme=transparent&hide_border=true"
-    height="165"
-    alt="Lenguajes más utilizados"
-  />
-</div>
-
-<div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=wilmersiguencia&theme=transparent&hide_border=true"
-    height="165"
-    alt="Racha de contribuciones"
-  />
-</div>
-
----
-
-## Let's Build Something Together
-
-I'm interested in collaborating on projects involving:
-
-- Python Backend Development
-- REST API Development & Integrations
-- Business Process Automation
-- Database Solutions
-- CI/CD & Software Security
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <strong>Turning business problems into reliable software solutions.</strong>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,js,postgres,mysql,sqlite,redis,docker,git,github,gitlab,linux" alt="Tech stack"/>
+</p>
+
+<h2 align="center">Currently Learning</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?logo=gitlab&logoColor=white" alt="GitLab CI"/>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/Docker_Security-2496ED?logo=docker&logoColor=white" alt="Docker Security"/>
+  <img src="https://img.shields.io/badge/Cloud-232F3E" alt="Cloud"/>
+</p>
+
+<hr/>
+
+<h2 align="center">GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=wilmersiguencia&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wilmersiguencia&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top languages"/>
+</p>
+
+<hr/>
+
+<h3 align="center">Got a process that's slow, manual, or error-prone? Let's talk.</h3>
+
+<p align="center">
+  <a href="mailto:TODO@email.com">TODO@email.com</a> ·
+  <a href="https://www.linkedin.com/in/wilmer-siguencia-92022b293/">LinkedIn</a>
 </p>
