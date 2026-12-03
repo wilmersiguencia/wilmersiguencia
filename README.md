@@ -149,12 +149,29 @@ Currently developing an automated security pipeline to identify vulnerabilities 
 
 ---
 
-## GitHub Activity
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=wilmersiguencia&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wilmersiguencia&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used languages"/>
-</p>
+<h2 align="center">📊 Actividad de GitHub</h2>
+
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=wilmersiguencia&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"
+    height="165"
+    alt="Estadísticas de GitHub"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=wilmersiguencia&layout=compact&theme=transparent&hide_border=true"
+    height="165"
+    alt="Lenguajes más utilizados"
+  />
+</div>
+
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=wilmersiguencia&theme=transparent&hide_border=true"
+    height="165"
+    alt="Racha de contribuciones"
+  />
+</div>
 
 ---
 
