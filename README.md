@@ -1,215 +1,173 @@
-<h1 align="center">👋 Hi, I'm Wilmer Sigüencia</h1>
+
+<h1 align="center">Wilmer Sigüencia</h1>
 
 <h3 align="center">
-Software Engineering Student • Backend Developer • Data Analyst • AI Enthusiast
+  Python Backend Developer | Automation | DevSecOps
 </h3>
 
 <p align="center">
-Building intelligent solutions through software, data, and artificial intelligence.
+  Building reliable backend systems and automation solutions
+  that solve real-world business problems.
+</p>
+
+<p align="center">
+  <a href="https://github.com/wilmersiguencia">GitHub</a>
+  •
+  <a href="https://www.linkedin.com/in/wilmer-siguencia-92022b293/">LinkedIn</a>
 </p>
 
 ---
 
 <table>
 <tr>
+<td width="65%" valign="top">
 
-<td width="60%">
+## About Me
 
-## 👨‍💻 About Me
+I'm a Software Engineering student focused on **backend development, business automation, and secure software engineering**.
 
-I'm a **Software Engineering student** passionate about creating innovative solutions through **backend development, data analysis, and artificial intelligence**.
+I enjoy transforming business requirements into reliable software solutions, building APIs, integrating databases, and automating repetitive workflows.
 
-I enjoy transforming real-world problems into software products that automate processes and generate value through data.
+My goal is to develop maintainable applications following software engineering best practices, with a strong focus on performance, reliability, and security.
 
-Currently expanding my knowledge in **Machine Learning**, **Data Science**, and **Software Architecture** while building personal projects.
-
-- 🎓 Software Engineering Student
-- 🐍 Python Backend Developer
-- 📊 Data Analysis Enthusiast
-- 🤖 Learning Artificial Intelligence & Machine Learning
-- 🚀 Passionate about automation and software engineering
-- 🌱 Always learning new technologies
-
-</td>
-
-<td width="40%">
-
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="280"/>
+- Python Backend Development
+- REST API Development
+- Database Design & Integration
+- Business Process Automation
+- CI/CD & DevSecOps Practices
+- Software Architecture
 
 </td>
+<td width="35%" valign="middle" align="center">
 
+<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="220" alt="Coding animation"/>
+
+</td>
 </tr>
 </table>
 
 ---
 
-# 🚀 Currently Working On
+## Featured Projects
 
-- ⚽ Football Match Prediction using Data Science & Machine Learning
-- 📊 Improving my skills in Predictive Analytics
-- 🤖 Learning Artificial Intelligence
-- ☁️ Exploring Cloud Technologies
-- 💼 Building projects for my professional portfolio
+### 01. Business Management ERP
 
----
+A business management system designed to centralize business operations, including inventory, sales, expenses, and product management.
 
-# 📂 Featured Projects
+**Technology Stack**
 
-## 💧 Water Management System
+`Python` `FastAPI` `PostgreSQL` `Redis` `SQLAlchemy` `Docker`
 
-Web application designed to manage water meter readings and customer information through digital automation.
-
-**Tech:**
-
-`Python` `Flask` `SQLite`
+**Focus:** Backend architecture, database management, authentication, and business workflows.
 
 ---
 
-## 🌐 Responsive Landing Page
+### 02. Water Management & Billing System
 
-Modern landing page focused on responsive design, clean interfaces, and user experience.
+A web application designed to manage customer information, water meter readings, billing calculations, and operational reports.
 
-**Tech:**
+**Technology Stack**
 
-`HTML5` `CSS3`
+`Python` `Flask` `SQL` `JavaScript` `Excel/CSV`
 
----
-
-## ⚽ Football Match Prediction (In Progress)
-
-Machine Learning project focused on predicting football match outcomes using historical statistics and data analysis.
-
-Current features:
-
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Feature Engineering
-- Predictive Models
-- Model Evaluation
+**Focus:** Business automation, billing workflows, data processing, and reporting.
 
 ---
 
-# 🛠️ Technologies & Tools
+### 03. Business Automation & Lead Generation
 
-### 💻 Languages
+A Python-based automation project designed to collect business information, analyze websites, and organize potential leads.
+
+**Technology Stack**
+
+`Python` `Playwright` `Web Scraping` `Data Processing`
+
+**Focus:** Workflow automation, information extraction, and lead qualification.
+
+---
+
+### 04. Secure CI/CD Pipeline
+
+Currently developing an automated security pipeline to identify vulnerabilities before software deployment.
+
+**Technology Stack**
+
+`GitHub Actions` `Gitleaks` `Semgrep` `Trivy` `Docker`
+
+**Focus:** Shift-Left Security, automated vulnerability scanning, and secure software delivery.
+
+---
+
+## Technical Skills
+
+### Languages
 
 <p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" alt="Python"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" alt="JavaScript"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="42" alt="PHP"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" alt="Java"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42" alt="SQL"/>
+</p>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45"/>
+### Backend & Frameworks
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45"/>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="42" alt="FastAPI"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="42" alt="Flask"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="42" alt="SQLAlchemy"/>
+</p>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45"/>
+### Databases
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45"/>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" alt="PostgreSQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42" alt="MySQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="42" alt="SQLite"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="42" alt="Redis"/>
+</p>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45"/>
+### DevOps & Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45"/>
-
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" alt="Git"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" alt="GitHub"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="42" alt="GitLab"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="42" alt="Docker"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="42" alt="Linux"/>
 </p>
 
 ---
 
-### 📚 Libraries & Frameworks
+## Currently Learning & Improving
 
-<p>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45"/>
-
-</p>
+- CI/CD automation with GitHub Actions and GitLab CI.
+- Application Security and automated vulnerability scanning.
+- Infrastructure as Code with Terraform.
+- Docker security and container hardening.
+- Cloud infrastructure and deployment practices.
 
 ---
 
-### 🗄️ Databases
-
-<p>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45"/>
-
-</p>
-
----
-
-### ⚙️ Tools
-
-<p>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45"/>
-
-</p>
-
----
-
-# 🎯 Career Goals
-
-- 🤖 Become an AI Engineer
-- 📊 Specialize in Data Science & Machine Learning
-- ☁️ Learn Cloud Computing
-- 🚀 Build AI-powered SaaS products
-- 💼 Work with international clients
-- 🌎 Create software that solves real-world problems through data
-
----
-
-# 📊 GitHub Stats
+## GitHub Activity
 
 <p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=wilmersiguencia&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wilmersiguencia&layout=compact&theme=tokyonight&hide_border=true"/>
-
+<img src="https://github-readme-stats.vercel.app/api?username=wilmersiguencia&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wilmersiguencia&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used languages"/>
 </p>
 
 ---
+
+## Let's Build Something Together
+
+I'm interested in collaborating on projects involving:
+
+- Python Backend Development
+- REST API Development & Integrations
+- Business Process Automation
+- Database Solutions
+- CI/CD & Software Security
 
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=wilmersiguencia&theme=tokyonight&hide_border=true"/>
-
+  <strong>Turning business problems into reliable software solutions.</strong>
 </p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wilmersiguencia&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 📫 Connect with Me
-
-<p align="left">
-
-<a href="https://github.com/wilmersiguencia">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/wilmer-siguencia-92022b293/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<h3 align="center">
-
-"Building intelligent solutions through software, data, and artificial intelligence."
-
-</h3>
